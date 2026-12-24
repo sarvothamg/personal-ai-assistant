@@ -1,0 +1,30 @@
+{
+  "tasks": [
+    {
+      "id": "T1",
+      "title": "Review automation test",
+      "status": "pending",
+      "priority": 1,
+      "due": "2026-01-15",
+      "minutes": 25
+    },
+    {
+      "id": "T2",
+      "title": "Study container basics",
+      "status": "pending",
+      "priority": 2,
+      "due": "2026-01-16",
+      "minutes": 30
+    },
+    {
+      "id": "T3",
+      "title": "Prepare mock interview",
+      "status": "pending",
+      "priority": 3,
+      "due": "2026-01-17",
+      "minutes": 20
+    }
+  ],
+  "today": "2026-01-15",
+  "budget_minutes": 50
+}
